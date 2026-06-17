@@ -4,10 +4,10 @@ Unofficial Python integrations for HomeBase.
 
 ## Integrations
 
-- `homebase_list_employees.py` - `list_employees` (7,792 live events).
-- `homebase_list_timesheets.py` - `list_timesheets` (3,988 live events).
-- `homebase_get_upcoming_appointments.py` - `get_upcoming_appointments` (2,391 live events).
-- `homebase_list_wages.py` - `list_wages` (8 live events).
+- `homebase_list_employees.py` - `list_employees`.
+- `homebase_list_timesheets.py` - `list_timesheets`.
+- `homebase_get_upcoming_appointments.py` - `get_upcoming_appointments`.
+- `homebase_list_wages.py` - `list_wages`.
 
 ## Usage
 
